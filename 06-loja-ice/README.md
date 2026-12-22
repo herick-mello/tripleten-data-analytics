@@ -19,3 +19,7 @@ Python, Pandas, NumPy, SciPy, Plotly e Jupyter.
 Abra [analise.ipynb](analise.ipynb) no GitHub ou no Jupyter. Obtenha a base de uma fonte autorizada e coloque em data/: games.csv. Os CSVs do curso não são redistribuídos. Instale as dependências do arquivo requirements.txt na raiz e execute as células em ordem.
 
 Versão de portfólio: código revisado, resultados agregados, sem comentários privados dos revisores; os originais aprovados foram preservados.
+
+## Verificação técnica da cópia
+
+Todas as células de análise foram reexecutadas com o arquivo original games.csv. A construção dos gráficos foi executada sem abrir as janelas de visualização; resultados dos testes t conferidos.

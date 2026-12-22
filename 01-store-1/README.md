@@ -19,3 +19,7 @@ Python (biblioteca padrão).
 Abra [analise.ipynb](analise.ipynb) no GitHub ou no Jupyter. Nenhum arquivo externo necessário. Instale as dependências do arquivo requirements.txt na raiz e execute as células em ordem.
 
 Versão de portfólio: código revisado, resultados agregados, sem comentários privados dos revisores; os originais aprovados foram preservados.
+
+## Verificação técnica da cópia
+
+Todas as células de código foram executadas na revisão da cópia de portfólio; exemplos anonimizados.

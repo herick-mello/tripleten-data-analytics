@@ -19,3 +19,7 @@ Python, Pandas e Matplotlib.
 Abra [analise.ipynb](analise.ipynb) no GitHub ou no Jupyter. Obtenha a base de uma fonte autorizada e coloque em data/: instacart_orders.csv, products.csv, aisles.csv, departments.csv, order_products.csv. Os CSVs do curso não são redistribuídos. Instale as dependências do arquivo requirements.txt na raiz e execute as células em ordem.
 
 Versão de portfólio: código revisado, resultados agregados, sem comentários privados dos revisores; os originais aprovados foram preservados.
+
+## Verificação técnica da cópia
+
+Validação da sintaxe, conferência da métrica de recompra e da conclusão no notebook aprovado. Não reexecutado nesta revisão por falta dos CSVs locais.

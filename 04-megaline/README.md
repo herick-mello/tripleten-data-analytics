@@ -19,3 +19,7 @@ Python, Pandas, NumPy, Matplotlib, Seaborn e SciPy.
 Abra [analise.ipynb](analise.ipynb) no GitHub ou no Jupyter. Obtenha a base de uma fonte autorizada e coloque em data/: megaline_calls.csv, megaline_internet.csv, megaline_messages.csv, megaline_plans.csv, megaline_users.csv. Os CSVs do curso não são redistribuídos. Instale as dependências do arquivo requirements.txt na raiz e execute as células em ordem.
 
 Versão de portfólio: código revisado, resultados agregados, sem comentários privados dos revisores; os originais aprovados foram preservados.
+
+## Verificação técnica da cópia
+
+Cálculos reexecutados com os cinco CSVs oficiais, reproduzindo médias e valores-p. Gráficos tiveram a sintaxe validada, mas não foram renderizados neste teste local devido à restrição do ambiente Windows.

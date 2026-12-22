@@ -19,3 +19,7 @@ Python e Pandas.
 Abra [analise.ipynb](analise.ipynb) no GitHub ou no Jupyter. Obtenha a base de uma fonte autorizada e coloque em data/: music_project_en.csv. Os CSVs do curso não são redistribuídos. Instale as dependências do arquivo requirements.txt na raiz e execute as células em ordem.
 
 Versão de portfólio: código revisado, resultados agregados, sem comentários privados dos revisores; os originais aprovados foram preservados.
+
+## Verificação técnica da cópia
+
+Validação da sintaxe e conferência dos resultados armazenados no notebook original. Não reexecutado nesta revisão por falta do CSV local original.
