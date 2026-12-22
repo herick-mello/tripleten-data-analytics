@@ -1,0 +1,7 @@
+pandas>=1.5,<3
+numpy>=1.23,<3
+scipy>=1.9,<2
+matplotlib>=3.6,<4
+seaborn>=0.12,<1
+plotly>=5,<7
+jupyterlab>=4,<5
